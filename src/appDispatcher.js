@@ -1,3 +1,3 @@
-import { Dispatcher } from "flux";
-const dispatcher = new Dispatcher();
+import flux from "flux";
+const dispatcher = new flux.Dispatcher();
 export default dispatcher;
