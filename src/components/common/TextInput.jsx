@@ -2,7 +2,7 @@ import React from "react";
 import PropTypes from "prop-types";
 
 const TextInput = (props) => {
-  let wrapperClass = "form-group";
+  let wrapperClass = "mb-3";
   if (props.error.length > 0) {
     wrapperClass += " has-error";
   }
