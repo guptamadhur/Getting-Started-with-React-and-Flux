@@ -14,7 +14,7 @@ const CourseForm = (props) => {
         error={props.errors.title}
       />
 
-      <div className="form-group">
+      <div className="mb-3">
         <label htmlFor="author">Author</label>
         <div className="field">
           <select
